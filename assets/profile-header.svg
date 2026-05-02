@@ -1,0 +1,30 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Local AI agents, landing pages, and automation</title>
+  <desc id="desc">A clean GitHub profile header with abstract terminal panels and workflow lines.</desc>
+  <rect width="1200" height="360" rx="0" fill="#0B1020"/>
+  <rect x="42" y="42" width="1116" height="276" rx="24" fill="#111827" stroke="#243044"/>
+  <circle cx="88" cy="82" r="8" fill="#EF4444"/>
+  <circle cx="116" cy="82" r="8" fill="#F59E0B"/>
+  <circle cx="144" cy="82" r="8" fill="#10B981"/>
+  <text x="84" y="155" fill="#F8FAFC" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="46" font-weight="700">Local AI systems for real work</text>
+  <text x="86" y="204" fill="#CBD5E1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="500">MLX / coding agents / landing pages / automation / structured handoff</text>
+  <rect x="86" y="246" width="226" height="42" rx="21" fill="#2563EB"/>
+  <text x="113" y="273" fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700">agent workflows</text>
+  <rect x="330" y="246" width="178" height="42" rx="21" fill="#0F766E"/>
+  <text x="360" y="273" fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700">local LLMs</text>
+  <rect x="526" y="246" width="210" height="42" rx="21" fill="#7C3AED"/>
+  <text x="556" y="273" fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700">conversion pages</text>
+  <g opacity="0.95">
+    <rect x="812" y="86" width="254" height="34" rx="8" fill="#1F2937" stroke="#334155"/>
+    <rect x="812" y="138" width="190" height="34" rx="8" fill="#172554" stroke="#1D4ED8"/>
+    <rect x="812" y="190" width="254" height="34" rx="8" fill="#134E4A" stroke="#14B8A6"/>
+    <rect x="812" y="242" width="162" height="34" rx="8" fill="#312E81" stroke="#8B5CF6"/>
+    <path d="M770 103H812" stroke="#64748B" stroke-width="3"/>
+    <path d="M770 207H812" stroke="#64748B" stroke-width="3"/>
+    <path d="M770 259H812" stroke="#64748B" stroke-width="3"/>
+    <path d="M1066 155H1104V207H1066" stroke="#64748B" stroke-width="3"/>
+    <circle cx="770" cy="103" r="7" fill="#38BDF8"/>
+    <circle cx="770" cy="207" r="7" fill="#2DD4BF"/>
+    <circle cx="770" cy="259" r="7" fill="#A78BFA"/>
+  </g>
+</svg>
