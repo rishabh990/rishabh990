@@ -69,7 +69,7 @@ chmod +x scripts/*.sh
 
 ## Public Work
 
-Some work here stays private while it is being shaped. Public repos will be kept small, documented, and useful enough to copy.
+More public projects are coming as they are cleaned up, documented, and made useful enough to copy.
 
 <p align="center">
   <a href="https://github.com/rishabh990?tab=repositories">
